@@ -1,0 +1,25 @@
+# 构建产物
+build/
+*.apk
+*.idsig
+*.ap_
+*.dex
+*.class
+
+# 签名文件：绝对不要提交
+debug.keystore
+*.keystore
+*.jks
+
+# 依赖
+node_modules/
+
+# 测试过程中产生的临时数据
+test/probe-result.json
+test/bigsources.json
+test/sample-config.json
+
+# 系统文件
+.DS_Store
+Thumbs.db
+*.log
