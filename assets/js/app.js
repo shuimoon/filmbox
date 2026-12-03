@@ -1455,9 +1455,6 @@
   views.diag = function () {
     app.innerHTML =
       topbar('自检', { back: true }) +
-      '<div class="pad" style="padding-top:6px;font-size:12px;color:var(--text-3);line-height:1.9">' +
-      '装不上、白屏、播放不了的时候，把这一页截图发我，我就能定位。' +
-      '</div>' +
       '<div id="diag-body"><div class="empty" style="padding:30px"><span class="spin"></span> 检测中…</div></div>' +
       '<div class="pad" style="margin-top:14px"><button class="btn" data-act="diag-again">重新检测</button></div>';
     runDiag();
